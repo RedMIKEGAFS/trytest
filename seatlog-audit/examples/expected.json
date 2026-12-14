@@ -1,0 +1,8 @@
+{
+  "basis": "observed_from_empty",
+  "features": {"sim": {"peak_observed": 2, "open_at_end": 1, "denied_events": 1}},
+  "anomalies": [
+    {"line": 6, "feature": "sim", "kind": "unmatched_checkin"},
+    {"line": 7, "feature": "sim", "kind": "duplicate_checkout"}
+  ]
+}
